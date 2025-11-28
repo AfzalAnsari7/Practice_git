@@ -1,0 +1,35 @@
+.navbar {
+  display: flex;
+  justify-content: flex-end;   /* Align items to right */
+  gap: 20px;                   /* Space between links */
+  padding: 15px 30px;          /* Top/Bottom | Left/Right */
+  background-color: #050505;   /* DodgerBlue background */
+  color: white;
+  align-items: center;         /* Vertically center items */
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 5px rgba(226, 28, 28, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Individual nav links */
+.nav-link {
+  color: white;
+  text-decoration: none;      /* Remove underline */
+  font-weight: bold;
+  padding: 8px 12px;          /* Make clickable area larger */
+  border-radius: 5px;         /* Rounded corners */
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* Slight transparent background */
+  transform: scale(1.05);                     /* Slight grow effect */
+}
+
+/* Active link (optional if using NavLink) */
+.nav-link.active {
+  background-color: rgba(255, 255, 255, 0.3);
+}
